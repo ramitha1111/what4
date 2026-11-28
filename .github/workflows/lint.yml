@@ -9,6 +9,7 @@ jobs:
   lint:
     runs-on: ubuntu-24.04
     name: lint
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
         with:
